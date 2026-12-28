@@ -1,2 +1,2 @@
 # DCheck-V1.8
-what's new? Fake drive detector for Windows: smart drive selector, OS scanner (Windows/MINT/VMNBoost), .vmdk/.vdi/.vbox support, SSD speed guard, skeuomorphic UI, 60 FPS easter eggs &amp; auto-admin.
+This program helps determine the actual capacity of a flash drive/disk by formatting it and filling it with data; if any issues arise, it will notify you.
